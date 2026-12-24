@@ -1,4 +1,4 @@
-const CACHE_NAME = "sn-cache-28a5fd9d36";
+const CACHE_NAME = "sn-cache-655f309c04";
 const ASSETS = ["./", "./index.html", "./math.css", "./manifest.json"];
 
 self.addEventListener("install", (event) => {
